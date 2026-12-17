@@ -1,0 +1,87 @@
+Статистичний аналіз результатів
+
+===== WITHIN =====
+
+[F1] Friedman по датасетах (n=5): chi2=14.24, p=0.0066
+  середні ранги (1 = найкращий): B1_LR=1.40, B2_Voting=2.00, B1_RF=3.40, B3_MLP=3.40, B2_Stacking=4.80
+  B1_LR vs B1_RF: Wilcoxon p=0.0000, Holm p=0.0000
+  B1_LR vs B2_Voting: Wilcoxon p=0.1687, Holm p=0.1687
+  B1_LR vs B2_Stacking: Wilcoxon p=0.0000, Holm p=0.0000
+  B1_LR vs B3_MLP: Wilcoxon p=0.0000, Holm p=0.0000
+
+[AUC] Friedman по датасетах (n=5): chi2=17.12, p=0.0018
+  середні ранги (1 = найкращий): B2_Voting=1.20, B1_LR=2.00, B1_RF=3.40, B2_Stacking=3.40, B3_MLP=5.00
+  B2_Voting vs B1_LR: Wilcoxon p=0.0003, Holm p=0.0003
+  B2_Voting vs B1_RF: Wilcoxon p=0.0000, Holm p=0.0000
+  B2_Voting vs B2_Stacking: Wilcoxon p=0.0000, Holm p=0.0000
+  B2_Voting vs B3_MLP: Wilcoxon p=0.0000, Holm p=0.0000
+
+[MCC] Friedman по датасетах (n=5): chi2=12.00, p=0.0174
+  середні ранги (1 = найкращий): B1_LR=1.60, B2_Voting=1.80, B1_RF=3.40, B3_MLP=4.00, B2_Stacking=4.20
+  B1_LR vs B1_RF: Wilcoxon p=0.0000, Holm p=0.0000
+  B1_LR vs B2_Voting: Wilcoxon p=0.9979, Holm p=0.9979
+  B1_LR vs B2_Stacking: Wilcoxon p=0.0000, Holm p=0.0000
+  B1_LR vs B3_MLP: Wilcoxon p=0.0000, Holm p=0.0000
+
+[top20_effort] Friedman по датасетах (n=5): chi2=6.08, p=0.1933
+  середні ранги (1 = найкращий): B2_Voting=1.60, B3_MLP=2.80, B1_RF=3.20, B2_Stacking=3.60, B1_LR=3.80
+  B2_Voting vs B1_LR: Wilcoxon p=0.0041, Holm p=0.0164
+  B2_Voting vs B1_RF: Wilcoxon p=0.0135, Holm p=0.0405
+  B2_Voting vs B2_Stacking: Wilcoxon p=0.0194, Holm p=0.0405
+  B2_Voting vs B3_MLP: Wilcoxon p=0.0683, Holm p=0.0683
+
+===== WITHIN: моделі проти евристик (top20_effort) =====
+model    B1_LR  B1_RF  B2_Voting  B2_Stacking  B3_MLP  H1_random  H2_small_first  H3_complexity
+dataset                                                                                        
+cm1      0.364  0.313      0.368        0.304   0.294      0.179           0.235          0.055
+jm1      0.361  0.368      0.378        0.338   0.370      0.183           0.357          0.087
+kc1      0.399  0.415      0.417        0.420   0.398      0.208           0.402          0.089
+kc2      0.260  0.260      0.286        0.283   0.292      0.229           0.260          0.086
+pc1      0.443  0.448      0.471        0.424   0.490      0.205           0.257          0.090
+B2_Voting - H2_small_first: середня різниця=+0.082, частка прогонів із виграшем=0.71, Wilcoxon p=0.0000 (залежні прогони)
+B2_Voting - H3_complexity: середня різниця=+0.303, частка прогонів із виграшем=0.96, Wilcoxon p=0.0000 (залежні прогони)
+B1_LR - H2_small_first: середня різниця=+0.063, частка прогонів із виграшем=0.57, Wilcoxon p=0.0001 (залежні прогони)
+B1_LR - H3_complexity: середня різниця=+0.284, частка прогонів із виграшем=0.97, Wilcoxon p=0.0000 (залежні прогони)
+
+===== CROSS =====
+
+[F1] Friedman по датасетах (n=5): chi2=11.84, p=0.0186
+  середні ранги (1 = найкращий): B1_LR=1.60, B2_Voting=2.00, B1_RF=3.20, B3_MLP=3.60, B2_Stacking=4.60
+  B1_LR vs B1_RF: Wilcoxon p=0.0043, Holm p=0.0085
+  B1_LR vs B2_Voting: Wilcoxon p=0.1688, Holm p=0.1688
+  B1_LR vs B2_Stacking: Wilcoxon p=0.0009, Holm p=0.0026
+  B1_LR vs B3_MLP: Wilcoxon p=0.0001, Holm p=0.0002
+
+[AUC] Friedman по датасетах (n=5): chi2=16.00, p=0.0030
+  середні ранги (1 = найкращий): B2_Voting=1.40, B1_LR=2.20, B1_RF=2.60, B2_Stacking=3.80, B3_MLP=5.00
+  B2_Voting vs B1_LR: Wilcoxon p=0.0554, Holm p=0.0554
+  B2_Voting vs B1_RF: Wilcoxon p=0.0001, Holm p=0.0002
+  B2_Voting vs B2_Stacking: Wilcoxon p=0.0001, Holm p=0.0002
+  B2_Voting vs B3_MLP: Wilcoxon p=0.0001, Holm p=0.0002
+
+[MCC] Friedman по датасетах (n=5): chi2=14.24, p=0.0066
+  середні ранги (1 = найкращий): B1_LR=1.60, B2_Voting=2.00, B1_RF=2.60, B2_Stacking=4.20, B3_MLP=4.60
+  B1_LR vs B1_RF: Wilcoxon p=0.0946, Holm p=0.1892
+  B1_LR vs B2_Voting: Wilcoxon p=0.4212, Holm p=0.4212
+  B1_LR vs B2_Stacking: Wilcoxon p=0.0009, Holm p=0.0026
+  B1_LR vs B3_MLP: Wilcoxon p=0.0001, Holm p=0.0002
+
+[top20_effort] Friedman по датасетах (n=5): chi2=1.12, p=0.8911
+  середні ранги (1 = найкращий): B3_MLP=2.60, B1_RF=2.80, B2_Stacking=3.00, B2_Voting=3.00, B1_LR=3.60
+  B3_MLP vs B1_LR: Wilcoxon p=0.6377, Holm p=1.0000
+  B3_MLP vs B1_RF: Wilcoxon p=0.7267, Holm p=1.0000
+  B3_MLP vs B2_Voting: Wilcoxon p=0.6378, Holm p=1.0000
+  B3_MLP vs B2_Stacking: Wilcoxon p=0.2209, Holm p=0.8836
+
+===== CROSS: моделі проти евристик (top20_effort) =====
+model    B1_LR  B1_RF  B2_Voting  B2_Stacking  B3_MLP  H1_random  H2_small_first  H3_complexity
+dataset                                                                                        
+cm1      0.229  0.278      0.250        0.312   0.243      0.167           0.229          0.062
+jm1      0.363  0.315      0.352        0.270   0.352      0.201           0.356          0.087
+kc1      0.387  0.301      0.390        0.250   0.315      0.222           0.403          0.092
+kc2      0.248  0.327      0.292        0.337   0.292      0.203           0.276          0.076
+pc1      0.271  0.329      0.300        0.305   0.338      0.200           0.271          0.114
+B2_Voting - H2_small_first: середня різниця=+0.010, частка прогонів із виграшем=0.60, Wilcoxon p=0.0606 (залежні прогони)
+B2_Voting - H3_complexity: середня різниця=+0.230, частка прогонів із виграшем=1.00, Wilcoxon p=0.0006 (залежні прогони)
+B1_LR - H2_small_first: середня різниця=-0.007, частка прогонів із виграшем=0.20, Wilcoxon p=0.0496 (залежні прогони)
+B1_LR - H3_complexity: середня різниця=+0.213, частка прогонів із виграшем=1.00, Wilcoxon p=0.0006 (залежні прогони)

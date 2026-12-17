@@ -1,0 +1,17 @@
+dataset  rows_raw  placeholder_rows  rows_with_na_filled  duplicates_removed  rows_clean  defect_rate
+    kc1      2109                 1                    0                 897        1211        0.260
+    cm1       498                 1                    0                  56         441        0.109
+    kc2       522                 1                    0                 147         374        0.281
+    pc1      1109                 1                    0                 155         953        0.073
+    jm1     13204                 1                    0                4296        8907        0.225
+within kc1 done
+within cm1 done
+within kc2 done
+within pc1 done
+within jm1 done
+cross target=kc1 done
+cross target=cm1 done
+cross target=kc2 done
+cross target=pc1 done
+cross target=jm1 done
+Готово за 595 с

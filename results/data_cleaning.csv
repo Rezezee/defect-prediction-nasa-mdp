@@ -1,0 +1,6 @@
+dataset,rows_raw,placeholder_rows,rows_with_na_filled,duplicates_removed,rows_clean,defect_rate
+kc1,2109,1,0,897,1211,0.26
+cm1,498,1,0,56,441,0.109
+kc2,522,1,0,147,374,0.281
+pc1,1109,1,0,155,953,0.073
+jm1,13204,1,0,4296,8907,0.225
