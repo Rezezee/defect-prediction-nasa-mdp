@@ -1,0 +1,8 @@
+Бюджет перевірки 20% рядків коду
+Friedman по датасетах (n=5, стратегій=5): chi2=18.08, df=4, p=0.0012
+середні ранги (1 = найкращий): S4_model_density=1.00, S1_small_first=2.20, S0_random=3.20, S3_model_risk=3.60, S2_complexity=5.00
+різниця S4 - S1_small_first за наборами: cm1=+0.133, jm1=+0.021, kc1=+0.015, kc2=+0.025, pc1=+0.214
+S4_model_density vs S0_random: середня різниця=+0.189, Wilcoxon p=4.02e-11, Holm p=8.05e-11
+S4_model_density vs S1_small_first: середня різниця=+0.082, Wilcoxon p=5.17e-08, Holm p=5.17e-08
+S4_model_density vs S2_complexity: середня різниця=+0.303, Wilcoxon p=1.65e-13, Holm p=6.59e-13
+S4_model_density vs S3_model_risk: середня різниця=+0.204, Wilcoxon p=6.03e-12, Holm p=1.81e-11

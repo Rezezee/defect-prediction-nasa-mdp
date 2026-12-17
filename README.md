@@ -15,6 +15,7 @@ H3 (порядок за цикломатичною складністю v(g)). �
     python run_experiments.py --repeats 3 --seeds 3   # близько 10 хв на двох ядрах
     python analyze.py                                  # таблиці, статистичні тести, графіки
     python simulate_budget.py                          # криві за бюджетом, економічна модель (близько 5 хв)
+    python budget_stats.py                             # тест Фрідмана й тест Вілкоксона для бюджету 20 %
 
 Набори kc1, cm1, kc2, pc1, jm1 завантажуються автоматично у папку `data/` з відкритого дзеркала
 https://github.com/ApoorvaKrisna/NASA-promise-dataset-repository (дата звернення: 06.12.2026).
@@ -30,6 +31,7 @@ https://github.com/ApoorvaKrisna/NASA-promise-dataset-repository (дата зв�
 | `run_experiments.py` | запуск експерименту (всередині проєкту та між проєктами) |
 | `analyze.py` | зведені таблиці, тест Фрідмана, графіки |
 | `simulate_budget.py` | моделювання за бюджетом перевірки та економіка |
+| `budget_stats.py` | статистика для бюджету 20 % (підрозділ 2.3): тест Фрідмана, Вілкоксон з поправкою Холма |
 | `results/` | результати прогону, що використано в роботі |
 
 ## Сценарії оцінювання
